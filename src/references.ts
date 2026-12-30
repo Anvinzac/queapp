@@ -1,0 +1,255 @@
+export type FeatureReference = {
+  name: string
+  url: string
+  summary: string
+  vietnam: string
+}
+
+export const featureReferences: Record<string, FeatureReference> = {
+  'Community noticeboard': {
+    name: 'Crossiety — digital village square',
+    url: 'https://crossiety.ch/en/municipalities',
+    summary: 'Swiss municipalities use Crossiety for local news, events, classifieds, and official communication in one trusted digital space.',
+    vietnam: 'Start at the commune level with Zalo OA and village loudspeakers; let commune staff verify notices before publishing.',
+  },
+  'Verified local directory': {
+    name: 'CityByApp — verified local information',
+    url: 'https://www.citybyapp.com/',
+    summary: 'CityByApp publishes local information from verified civic agencies, businesses, nonprofits, and accountable community organizations.',
+    vietnam: 'Begin with commune health stations, agrovets, mechanics, and drivers; verify each listing through a local organization.',
+  },
+  'Help & request board': {
+    name: 'Nextdoor — Neighbors Helping Neighbors',
+    url: 'https://about.nextdoor.com/press-releases/walmart-and-nextdoor-launch-new-neighbors-helping-neighbors-program',
+    summary: 'Nextdoor organized local Help Groups so residents could request and offer groceries, medication pickup, and other support.',
+    vietnam: 'Structure existing Zalo village groups around clear requests, response status, and trusted neighborhood moderators.',
+  },
+  'Local transport coordination': {
+    name: 'Nabogo — rural shared mobility',
+    url: 'https://interregeurope.eu/good-practices/integrating-incentivised-carpooling-into-public-transport-system',
+    summary: 'Nabogo connects passengers with drivers traveling the same route, linking villages and small towns to regional transport.',
+    vietnam: 'Build around existing xe ghép, market-day pickups, and motorbike routes; allow SMS or phone booking.',
+  },
+  'Local marketplace': {
+    name: 'Soko Kijiji — digital village market',
+    url: 'https://mastercardfdn.org/en/what-we-do/impact-stories/soko-kijiji-rebuilding-the-village-market-for-the-digital-age',
+    summary: 'Soko Kijiji gives informal market traders mobile tools to source, trade, and distribute produce while keeping familiar market practices.',
+    vietnam: 'Prioritize pickup at chợ and commune collection points; integrate with existing Facebook and Zalo sellers.',
+  },
+  'Prices & demand': {
+    name: 'Esoko — market prices by SMS',
+    url: 'https://www.ifc.org/en/stories/2010/esoko-empowers-farmers-one-text-at-a-time',
+    summary: 'Esoko sends market prices, weather, and farm advice by text; research in Ghana found higher prices and income for farmers.',
+    vietnam: 'Collect prices at chợ đồng and cooperatives, then deliver them by SMS, Zalo, and voice in plain Vietnamese.',
+  },
+  'Group buying': {
+    name: 'ShareDeal — community group buying',
+    url: 'https://yy.ventures/news-views-more/smarter-groceries-for-bangladeshi-households-the-sharedeal-way-',
+    summary: 'ShareDeal aggregates grocery orders in Bangladesh so households unlock lower prices and farmers gain fairer market access.',
+    vietnam: 'Use hội nông dân, cooperatives, and parent groups to aggregate orders with one trusted organizer and pickup point.',
+  },
+  'Equipment sharing': {
+    name: 'Hello Tractor — tractor booking platform',
+    url: 'https://unsgsa.org/stories/hello-tractor-revolutionizing-farming-and-fueling-economic-empowerment-through-digital-financing-smallholders-kenya',
+    summary: 'Hello Tractor connects tractor owners and booking agents with smallholder farmers, expanding access to mechanization.',
+    vietnam: 'Connect máy kéo owners, machine cooperatives, and local repair technicians through commune agriculture officers.',
+  },
+  'Local job & wage board': {
+    name: 'Digital Labour Chowk',
+    url: 'https://ink-fellows.org/impact/restoring-dignity-to-labour-ink-fellow-chandrashekhar-mandals-digital-chowk-for-daily-wage-workers',
+    summary: 'Digital Labour Chowk moves India’s daily-wage labor markets online, helping workers find contractors and steady work.',
+    vietnam: 'Digitize skills and availability for construction and farm laborers; verify contractors and show pay clearly.',
+  },
+  'Farmer & producer groups': {
+    name: 'Digital Green — Kisan Diary',
+    url: 'https://www.digitalgreen.org/insights/women-data-agency-kisan-diary',
+    summary: 'Digital Green strengthens farmer producer organizations with shared records, advisory support, and mobile coaching.',
+    vietnam: 'Build on existing hội nông dân and hợp tác xã with shared production records, group buying, and voice-based advice.',
+  },
+  'Weather & seasonal advisories': {
+    name: 'Ignitia — localized SMS forecasts',
+    url: 'https://innovation.wfp.org/project/ignitia',
+    summary: 'Ignitia delivers localized tropical weather forecasts by SMS so smallholder farmers can plan field work and reduce risk.',
+    vietnam: 'Combine national forecasts with commune observations, seasonal calendars, and loudspeaker or voice alerts.',
+  },
+  'Crop & livestock support': {
+    name: 'Plantix — photo crop diagnosis',
+    url: 'https://plantix.net/en/blog/how-farmer-kapil-achieved-bumper-harvest-with-plantix',
+    summary: 'Plantix helps farmers identify crop problems from photos and receive targeted guidance, improving yields and input use.',
+    vietnam: 'Focus on priority Vietnamese crops and connect uncertain cases to local khuyến nông or veterinary officers.',
+  },
+  'Water & irrigation updates': {
+    name: 'Oorja — solar irrigation scheduling',
+    url: 'https://oorjasolutions.org/looking-back-at-2023',
+    summary: 'Oorja piloted a smartphone irrigation scheduling app that helps farmers plan solar pump use and water application.',
+    vietnam: 'Start with simple watering rotations, pump fault reports, and schedules managed by local irrigation groups.',
+  },
+  'Land & resource mapping': {
+    name: 'DIGIMAP — participatory village mapping',
+    url: 'https://seasia.co/2024/09/04/collaborative-mapping-for-sustainable-agriculture-in-indonesian-village-the-digimap-approach',
+    summary: 'DIGIMAP worked with an Indonesian village to map boundaries and land use through participatory mapping.',
+    vietnam: 'Co-map forests, farms, water points, and fishing zones with village officials while protecting sensitive tenure data.',
+  },
+  'Disaster preparedness': {
+    name: 'Balangay — disaster information app',
+    url: 'https://www.makingallvoicescount.org/news/balangay-a-mobile-app-for-disseminating-disaster-information-in-philippines/',
+    summary: 'Balangay explains disaster risks and preparedness in simple mobile formats for Filipino communities facing typhoons and earthquakes.',
+    vietnam: 'Use short Vietnamese lessons, evacuation maps, and household checklists for typhoon and flood preparation.',
+  },
+  'Emergency alerts': {
+    name: 'FrontlineSMS — disaster relief messaging',
+    url: 'https://soldevelofoundation.org/frontlinesms-reaching-those-in-need-through-sms',
+    summary: 'FrontlineSMS has supported disaster warnings, relief coordination, and two-way communication in low-connectivity settings.',
+    vietnam: 'Connect commune warning teams, SMS, Zalo, and loudspeakers; include a simple safety check-in response.',
+  },
+  'Health facility information': {
+    name: 'Medic — community health worker tools',
+    url: 'https://medic.org/stories/empowering-digitized-community-health-in-kenya-medics-journey-of-impact-and-growth/',
+    summary: 'Medic’s offline-capable tools help community health workers deliver care and connect households to health services.',
+    vietnam: 'List trạm y tế, mobile clinic schedules, and referral contacts; keep updates controlled by local health workers.',
+  },
+  'Community health campaigns': {
+    name: 'Viamo — UNICEF Agoo 5100',
+    url: 'https://viamo.io/global-health/unicef-agoo-5100-reaches-10-million-engagements',
+    summary: 'UNICEF and Viamo used interactive voice response in Ghana to deliver health information and reach millions of engagements.',
+    vietnam: 'Use Vietnamese voice messages for maternal health, vaccination, sanitation, and disease prevention campaigns.',
+  },
+  'Elder & caregiver support': {
+    name: 'Caring Village — care coordination',
+    url: 'https://www.aarp.org/personal-technology/top-caregiving-apps/',
+    summary: 'Caring Village helps families build a care team, coordinate tasks, arrange transport, and share updates around a loved one.',
+    vietnam: 'Combine family care circles with commune health volunteers for check-ins, medicine pickup, and transport.',
+  },
+  'Food & essentials support': {
+    name: 'ShareTheMeal — community food support',
+    url: 'https://wfp.org/stories/sharethemeal-wfp-app-reaches-200-million-meals-milestone',
+    summary: 'WFP’s ShareTheMeal lets people fund food assistance for vulnerable families and has shared hundreds of millions of meals.',
+    vietnam: 'Partner with local charities and cooperatives on surplus food or community pantry programs while protecting recipient privacy.',
+  },
+  'Phone or community verification': {
+    name: 'ID2020 — inclusive digital identity',
+    url: 'https://blogs.microsoft.com/blog/2018/01/22/partnering-for-a-path-to-digital-identity/',
+    summary: 'ID2020 works with public and private partners to give people without standard documents a portable digital identity.',
+    vietnam: 'Allow verification through household registration, commune staff, cooperatives, or trusted referrals—not only national ID.',
+  },
+  'Community endorsements': {
+    name: 'Nextdoor — neighbor recommendations',
+    url: 'https://business.nextdoor.com/en-us/resources/success-stories/portland-business-thrives-with-nextdoor-recommendations',
+    summary: 'Nextdoor shows how recommendations from neighbors help local service businesses build trust and win customers.',
+    vietnam: 'Use specific, recent endorsements for mechanics, tutors, drivers, and traders from people in the same commune.',
+  },
+  'Reporting & moderation': {
+    name: 'SeeClickFix — resident issue reporting',
+    url: 'https://seeclickfix.com/',
+    summary: 'SeeClickFix connects residents with local governments to report non-emergency issues and track them through resolution.',
+    vietnam: 'Train local moderators to handle scams, harassment, unsafe listings, and disputes with clear community rules.',
+  },
+  'Transaction safeguards': {
+    name: 'Escrow.com — protected transactions',
+    url: 'https://www.escrow.com/support/faqs/how-does-online-escrow-work',
+    summary: 'Escrow.com holds funds while goods or services are delivered and inspected, protecting both buyer and seller.',
+    vietnam: 'Use trusted third-party deposits and payment confirmation for higher-value items while keeping cash pickup available.',
+  },
+  'Privacy controls': {
+    name: 'Signal — privacy-first communication',
+    url: 'https://signal.org/blog/protecting-your-privacy',
+    summary: 'Signal builds privacy into its communication product with minimal data collection and strong encryption.',
+    vietnam: 'Default to hidden phone numbers and approximate locations, with quick logout and consent controls for shared phones.',
+  },
+  'Offline-first mode': {
+    name: 'Kiwix — offline knowledge access',
+    url: 'https://kiwix.org/en/about/',
+    summary: 'Kiwix lets people download Wikipedia and other knowledge collections and use them without an internet connection.',
+    vietnam: 'Offer a downloadable commune pack with directories, notices, prices, and emergency contacts that sync later.',
+  },
+  'SMS & voice updates': {
+    name: 'Viamo — mobile voice and SMS',
+    url: 'https://viamo.io/viamo-platform/viamo-at-10/',
+    summary: 'Viamo delivers information, surveys, and two-way communication through voice and SMS across low-connectivity markets.',
+    vietnam: 'Use SMS, Zalo, and recorded Vietnamese voice messages; allow feature-phone users to receive and confirm alerts.',
+  },
+  'Low-data mode': {
+    name: 'Opera Mini — data-saving browser',
+    url: 'https://blogs.opera.com/africa/2023/09/opera-mini-hits-1-billion-downloads-worldwide-celebrating-18-years-of-its-existence',
+    summary: 'Opera Mini compresses web pages to use far less data, making the internet more practical in emerging markets.',
+    vietnam: 'Ship a text-first hub with compressed images, deferred media, and Wi-Fi-only downloads for shared connections.',
+  },
+  'Multilingual support': {
+    name: 'Mozilla Common Voice — Vietnamese',
+    url: 'https://commonvoice.mozilla.org/vi',
+    summary: 'Mozilla Common Voice builds open speech datasets through community contributions and already includes Vietnamese.',
+    vietnam: 'Support Vietnamese plus regional dialects, with community-reviewed translations and voice navigation.',
+  },
+  'Shared-device access': {
+    name: 'Internet-in-a-Box — community hotspots',
+    url: 'https://internet-in-a-box.org/',
+    summary: 'Internet-in-a-Box creates offline learning hotspots for schools and communities where many users share one connection.',
+    vietnam: 'Place shared access points in commune offices, schools, and libraries with guest sessions and quick privacy reset.',
+  },
+  'Accessible controls': {
+    name: 'Be My Eyes — accessible assistance',
+    url: 'https://www.bemyeyes.com/about-us/',
+    summary: 'Be My Eyes connects blind and low-vision people with volunteers and companies through accessible visual assistance.',
+    vietnam: 'Use large controls, icon-plus-text labels, high contrast, screen-reader support, and one-tap voice requests.',
+  },
+  'Low-end Android support': {
+    name: 'KaiOS — smart feature phone platform',
+    url: 'https://kaiostech.com/our-story',
+    summary: 'KaiOS brings useful mobile internet services to affordable feature phones in emerging markets.',
+    vietnam: 'Keep the Android app small and battery-efficient while offering SMS and voice fallback for older devices.',
+  },
+  'Village discussions': {
+    name: 'Crossiety — local community network',
+    url: 'https://crossiety.ch/en/regions/',
+    summary: 'Crossiety acts as a digital village square for regional exchange, local visibility, and trusted community communication.',
+    vietnam: 'Organize Zalo groups by topic and neighborhood with clear rules and trained local moderators.',
+  },
+  'Polls & consultations': {
+    name: 'Decidim — participatory budgeting',
+    url: 'https://decidim.org/case-studies/barcelona-budgeting',
+    summary: 'Barcelona used Decidim to let citizens propose, discuss, and vote on neighborhood budgets and projects.',
+    vietnam: 'Use simple polls for commune projects with SMS or voice participation and published results.',
+  },
+  'Issue reporting': {
+    name: 'SeeClickFix — civic issue tracking',
+    url: 'https://www.lasvegasnevada.gov/News/Blog/Detail/get-things-fixed-with-the-seeclickfix-app',
+    summary: 'SeeClickFix lets residents report roads, waste, and other local issues directly and follow their resolution.',
+    vietnam: 'Let residents photograph broken pumps, roads, and streetlights, then assign each issue to a commune team.',
+  },
+  'Trusted institution announcements': {
+    name: 'Zalo Official Accounts — Vietnam',
+    url: 'https://vietnam.vn/en/hang-nghin-xa-phuong-da-tiep-can-nguoi-dan-qua-app',
+    summary: 'Vietnamese government agencies use Zalo Official Accounts to reach residents at scale; communes and wards report billions of interactions.',
+    vietnam: 'Integrate with existing Zalo OA channels instead of replacing them; keep verified source labels and correction history.',
+  },
+  'Volunteer coordination': {
+    name: 'VolunteerMatch — volunteer network',
+    url: 'https://csrwire.com/press-release/volunteermatch-celebrates-20-years-of-connecting-good-people-with-good-causes/',
+    summary: 'VolunteerMatch has spent two decades connecting volunteers with local causes and organizations.',
+    vietnam: 'Coordinate with Đoàn thanh niên, Red Cross, and local associations using clear tasks, schedules, and safety notes.',
+  },
+  'Skills & learning board': {
+    name: 'Digital Green — farmer learning',
+    url: 'https://digitalgreen.org/insights/what-farmers-do-after-they-ask',
+    summary: 'Digital Green uses localized, community-based learning to help farmers adopt better practices and retain them over time.',
+    vietnam: 'Offer short Vietnamese videos and voice lessons for farming, vocational skills, literacy, and digital skills.',
+  },
+  'Mentorship matching': {
+    name: 'MentorCity — mentorship matching',
+    url: 'https://mentorcity.com/matching-mentors-the-new-way-to-connect-mentors-and-protegees',
+    summary: 'MentorCity matches mentors and mentees using self-directed, competency-based, and program-managed approaches.',
+    vietnam: 'Match young people with local tradespeople, farmers, and professionals, with guardian and safety controls.',
+  },
+  'Public internet access': {
+    name: 'Community Networks — Internet Society',
+    url: 'https://internetsociety.org/news/press-releases/2018/internet-society-isoc-and-digital-empowerment-foundation-show-a-path-to-connect-the-unconnected-in-india-through-community-networks',
+    summary: 'Internet Society and partners supported community networks to connect remote and rural areas in India.',
+    vietnam: 'Map Wi-Fi and charging points at schools and commune offices, then seed them with useful offline content.',
+  },
+  'Assisted digital services': {
+    name: 'Digital India — assisted access',
+    url: 'https://www.pib.gov.in/PressReleasePage.aspx?PRID=2202905&reg=3&lang=1',
+    summary: 'Digital India expanded internet access and assisted public-service delivery across rural and remote communities.',
+    vietnam: 'Train commune assistants to help with public forms and online services under clear consent and privacy rules.',
+  },
+}
